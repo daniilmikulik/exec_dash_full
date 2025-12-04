@@ -6,7 +6,7 @@ export default function Settings() {
   const [activeTab, setActiveTab] = useState('ethics-privacy');
 
   return (
-    <div className="flex gap-6">
+    <div className="flex gap-6 mt-6">
       <SettingsSidebar activeTab={activeTab} onTabChange={setActiveTab} />
       <div className="flex-1">
         {activeTab === 'ethics-privacy' && <EthicsPrivacy />}

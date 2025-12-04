@@ -1,74 +1,122 @@
-import { ExternalLink } from 'lucide-react';
+import { ExternalLink } from "lucide-react";
 
 const productData = [
   {
     id: 1,
-    product: 'Payment Gateway',
+    product: "Payment Gateway",
     impact: 92,
-    status: 'on-track',
+    status: "on-track",
   },
   {
     id: 2,
-    product: 'Analytics Platform',
+    product: "Analytics Platform",
     impact: 85,
-    status: 'on-track',
+    status: "on-track",
   },
   {
     id: 3,
-    product: 'Mobile SDK',
+    product: "Mobile SDK",
     impact: 68,
-    status: 'at-risk',
+    status: "at-risk",
   },
   {
     id: 4,
-    product: 'API Management',
+    product: "API Management",
     impact: 78,
-    status: 'on-track',
+    status: "on-track",
   },
 ];
 
 const teamData = [
   {
-    key: '1',
-    team: 'Payment Team',
+    key: "1",
+    team: "Payment Team",
     members: [
-      { initials: 'JD', avatar: 'https://images.unsplash.com/photo-1594077841990-3909f3a482a9?w=100' },
-      { initials: 'SK', avatar: 'https://images.unsplash.com/photo-1743865319071-929ac8a27bcd?w=100' },
-      { initials: 'AM', avatar: 'https://images.unsplash.com/photo-1759593218431-6f1585bc14de?w=100' },
-      { initials: 'RT', avatar: 'https://images.unsplash.com/photo-1661983228690-048b2434c4fb?w=100' },
+      {
+        initials: "JD",
+        avatar:
+          "https://images.unsplash.com/photo-1594077841990-3909f3a482a9?w=100",
+      },
+      {
+        initials: "SK",
+        avatar:
+          "https://images.unsplash.com/photo-1743865319071-929ac8a27bcd?w=100",
+      },
+      {
+        initials: "AM",
+        avatar:
+          "https://images.unsplash.com/photo-1759593218431-6f1585bc14de?w=100",
+      },
+      {
+        initials: "RT",
+        avatar:
+          "https://images.unsplash.com/photo-1661983228690-048b2434c4fb?w=100",
+      },
     ],
-    metric: 'Cycle Time',
-    value: '8.2 days',
-    benchmark: '5.0 days',
-    status: 'attention',
+    metric: "Cycle Time",
+    value: "8.2 days",
+    benchmark: "5.0 days",
+    status: "attention",
   },
   {
-    key: '2',
-    team: 'Mobile Team',
+    key: "2",
+    team: "Mobile Team",
     members: [
-      { initials: 'LP', avatar: 'https://images.unsplash.com/photo-1743865319071-929ac8a27bcd?w=100' },
-      { initials: 'MK', avatar: 'https://images.unsplash.com/photo-1661983228690-048b2434c4fb?w=100' },
-      { initials: 'DW', avatar: 'https://images.unsplash.com/photo-1724260793422-7754e5d06fbe?w=100' },
+      {
+        initials: "LP",
+        avatar:
+          "https://images.unsplash.com/photo-1743865319071-929ac8a27bcd?w=100",
+      },
+      {
+        initials: "MK",
+        avatar:
+          "https://images.unsplash.com/photo-1661983228690-048b2434c4fb?w=100",
+      },
+      {
+        initials: "DW",
+        avatar:
+          "https://images.unsplash.com/photo-1724260793422-7754e5d06fbe?w=100",
+      },
     ],
-    metric: 'Cycle Time',
-    value: '4.8 days',
-    benchmark: '5.0 days',
-    status: 'good',
+    metric: "Cycle Time",
+    value: "4.8 days",
+    benchmark: "5.0 days",
+    status: "good",
   },
   {
-    key: '3',
-    team: 'Backend Team',
+    key: "3",
+    team: "Backend Team",
     members: [
-      { initials: 'RG', avatar: 'https://images.unsplash.com/photo-1594077841990-3909f3a482a9?w=100' },
-      { initials: 'HS', avatar: 'https://images.unsplash.com/photo-1759593218431-6f1585bc14de?w=100' },
-      { initials: 'NK', avatar: 'https://images.unsplash.com/photo-1661983228690-048b2434c4fb?w=100' },
-      { initials: 'PL', avatar: 'https://images.unsplash.com/photo-1724260793422-7754e5d06fbe?w=100' },
-      { initials: 'QT', avatar: 'https://images.unsplash.com/photo-1743865319071-929ac8a27bcd?w=100' },
+      {
+        initials: "RG",
+        avatar:
+          "https://images.unsplash.com/photo-1594077841990-3909f3a482a9?w=100",
+      },
+      {
+        initials: "HS",
+        avatar:
+          "https://images.unsplash.com/photo-1759593218431-6f1585bc14de?w=100",
+      },
+      {
+        initials: "NK",
+        avatar:
+          "https://images.unsplash.com/photo-1661983228690-048b2434c4fb?w=100",
+      },
+      {
+        initials: "PL",
+        avatar:
+          "https://images.unsplash.com/photo-1724260793422-7754e5d06fbe?w=100",
+      },
+      {
+        initials: "QT",
+        avatar:
+          "https://images.unsplash.com/photo-1743865319071-929ac8a27bcd?w=100",
+      },
     ],
-    metric: 'Cycle Time',
-    value: '6.1 days',
-    benchmark: '5.0 days',
-    status: 'attention',
+    metric: "Cycle Time",
+    value: "6.1 days",
+    benchmark: "5.0 days",
+    status: "attention",
   },
 ];
 
@@ -97,7 +145,10 @@ export default function ProductTeamGrid() {
             </thead>
             <tbody>
               {productData.map((product) => (
-                <tr key={product.id} className="border-b border-[#F0F0F0] last:border-b-0">
+                <tr
+                  key={product.id}
+                  className="border-b border-[#F0F0F0] last:border-b-0"
+                >
                   <td className="py-4 text-[#262626]">{product.product}</td>
                   <td className="py-4">
                     <div className="flex items-center gap-3">
@@ -107,7 +158,7 @@ export default function ProductTeamGrid() {
                           style={{
                             width: `${product.impact}%`,
                             backgroundColor:
-                              product.impact >= 80 ? '#52C41A' : '#FAAD14',
+                              product.impact >= 80 ? "#52C41A" : "#FAAD14",
                           }}
                         />
                       </div>
@@ -117,7 +168,7 @@ export default function ProductTeamGrid() {
                     </div>
                   </td>
                   <td className="py-4">
-                    {product.status === 'on-track' ? (
+                    {product.status === "on-track" ? (
                       <span className="px-2 py-1 bg-[#F6FFED] text-[#52C41A] text-xs rounded border border-[#B7EB8F]">
                         On Track
                       </span>
@@ -170,12 +221,12 @@ export default function ProductTeamGrid() {
               <div className="flex justify-between text-xs text-[#8C8C8C]">
                 <span>{team.metric}</span>
                 <span>
-                  {team.value}{' '}
+                  {team.value}{" "}
                   <span
                     className={
-                      team.status === 'good'
-                        ? 'text-[#52C41A]'
-                        : 'text-[#FAAD14]'
+                      team.status === "good"
+                        ? "text-[#52C41A]"
+                        : "text-[#FAAD14]"
                     }
                   >
                     vs {team.benchmark} benchmark

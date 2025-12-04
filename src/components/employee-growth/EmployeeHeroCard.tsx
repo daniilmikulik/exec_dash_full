@@ -31,7 +31,7 @@ export default function EmployeeHeroCard() {
             {/* Badges */}
             <div className="flex flex-wrap gap-2 mb-4">
               <span className="px-3 py-1 bg-gradient-to-r from-[#FFF1F0] to-[#FFEBE8] text-[#E30611] text-sm rounded-full border border-[#FFCCC7]">
-                M-Shaped Expert
+                PaintDrip Expert
               </span>
               <span className="px-3 py-1 bg-[#F6FFED] text-[#52C41A] text-sm rounded-full border border-[#B7EB8F]">
                 Mentor

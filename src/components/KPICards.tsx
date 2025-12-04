@@ -29,7 +29,7 @@ const kpiData = [
   {
     title: 'Skill Coverage',
     value: '85%',
-    subtitle: 'M-shaped profile',
+    subtitle: 'PaintDrip profile',
     trend: 'neutral',
     trendColor: '#8C8C8C',
     icon: Target,

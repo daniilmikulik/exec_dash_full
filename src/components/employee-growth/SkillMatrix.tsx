@@ -33,7 +33,7 @@ export default function SkillMatrix() {
   return (
     <div className="bg-white border border-[#E8E8E8] rounded-xl overflow-hidden">
       <div className="px-6 py-4 border-b border-[#E8E8E8]">
-        <h3>Skill Matrix (M-Shaped Profile)</h3>
+        <h3>Skill Matrix (PaintDrip Profile)</h3>
       </div>
       <div className="p-6">
         <div className="flex justify-center mb-6">

@@ -1,36 +1,31 @@
-import {
-  BarChart2,
-  Package,
-  Users,
-  TrendingUp,
-  Settings,
-} from 'lucide-react';
+import { BarChart2, Package, Users, TrendingUp, Settings } from "lucide-react";
+import MTSLogo from "../assets/MTC_Logo_RGB.svg";
 
 const menuItems = [
   {
-    key: 'overview',
+    key: "overview",
     icon: BarChart2,
-    label: 'Overview',
+    label: "Overview",
   },
   {
-    key: 'portfolio',
+    key: "portfolio",
     icon: Package,
-    label: 'Product Portfolio',
+    label: "Product Portfolio",
   },
   {
-    key: 'team-health',
+    key: "team-health",
     icon: Users,
-    label: 'Team Health',
+    label: "Team Health",
   },
   {
-    key: 'employee-growth',
+    key: "employee-growth",
     icon: TrendingUp,
-    label: 'Employee Growth',
+    label: "Employee Growth",
   },
   {
-    key: 'settings',
+    key: "settings",
     icon: Settings,
-    label: 'Settings',
+    label: "Settings",
   },
 ];
 
@@ -42,9 +37,10 @@ interface SidebarProps {
 export default function Sidebar({ currentPage, onPageChange }: SidebarProps) {
   return (
     <aside className="w-[260px] bg-white border-r border-[#E8E8E8] h-screen sticky top-0 left-0 flex flex-col">
-      <div className="p-6 pb-8 border-b border-[#E8E8E8]">
-        <div className="text-[#E30611] text-[32px] font-[900] tracking-[2px]">
-          MTS
+      <div className="h-[72px] px-6 border-b border-[#E8E8E8] flex items-center">
+        <div className="flex items-center gap-2">
+          <img src={MTSLogo} alt="MTS Logo" className="h-8 w-auto" />
+          <span className="text-[#262626] text-xl font-medium">PerfLect</span>
         </div>
       </div>
 
@@ -58,8 +54,8 @@ export default function Sidebar({ currentPage, onPageChange }: SidebarProps) {
               onClick={() => onPageChange(item.key)}
               className={`w-full flex items-center gap-3 px-4 py-3 rounded-lg mb-1 transition-all ${
                 isActive
-                  ? 'bg-[#FFF1F0] text-[#E30611]'
-                  : 'text-[#595959] hover:bg-[#F5F5F5]'
+                  ? "bg-[#FFF1F0] text-[#E30611]"
+                  : "text-[#595959] hover:bg-[#F5F5F5]"
               }`}
             >
               <Icon size={20} />
